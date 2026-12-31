@@ -1,0 +1,5 @@
+/pihole-password
+/.pihole-password.*
+/etc-pihole/
+/.env
+.DS_Store
